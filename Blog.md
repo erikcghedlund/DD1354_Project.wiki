@@ -4,4 +4,6 @@
 
 Welcome to the DD1354 Project blog!
 
-A [draft for the project specification](../blob/master/docs/ProjectSpecification.md) has now been created.
+A [draft for the project specification](../blob/master/docs/ProjectSpecification.md) has now been created and an early concept image has been drawn.
+
+![Concept image](https://github.com/GammaEpsilon/DD1354_Project/blob/master/img/Project.png)
