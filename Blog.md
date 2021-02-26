@@ -1,5 +1,9 @@
 # Blog
 
+## 2021-02-26
+
+Added classes for representing the bodies in the simulation. Haven't debugged them, so this migth backfire in the future
+
 ## 2021-02-24
 
 Welcome to the DD1354 Project blog!
