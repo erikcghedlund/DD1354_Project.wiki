@@ -1,5 +1,9 @@
 # Blog
 
+## 2021-02-26 part two
+
+Debugged the body classes. Started on simulation by creating the original arch
+
 ## 2021-02-26
 
 Added classes for representing the bodies in the simulation. Haven't debugged them, so this migth backfire in the future
