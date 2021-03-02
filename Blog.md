@@ -1,5 +1,9 @@
 # Blog
 
+## 2021-03-02
+
+Added bat initialisation in sim. The project-implementation seems less and less trivial for each passing day
+
 ## 2021-02-26 part two
 
 Debugged the body classes. Started on simulation by creating the original arch
