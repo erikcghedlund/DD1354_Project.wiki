@@ -1,5 +1,22 @@
 # Blog
 
+## 2021-03-04
+
+Fixed an nasty bug when calculating the angle the bat should have to hit the ball
+Code went from
+```py
+def set_angle(self, cx, cy): # Doesn't work
+    atan((cx-self.x)/(cy-self.y))
+```
+to
+```py
+def set_angle(self, cx, cy): # Does work
+    try:
+        self.angle = pi*int((cx-self.x)<0)-atan((cy-self.y)/(cx-self.x))
+    except ZeroDivisionError:
+        self.angle = -self.__sign__(cy-self.y)*(pi/2)
+```
+
 ## 2021-03-02
 
 Added bat initialisation in sim. The project-implementation seems less and less trivial for each passing day
