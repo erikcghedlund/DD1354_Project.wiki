@@ -1,5 +1,13 @@
 # Blog
 
+## 2021-03-08
+
+First demo gif:
+
+![demo gif](https://github.com/GammaEpsilon/DD1354_Project/blob/master/img/DEMO_2021-03-08.gif)
+
+TODO Write some more
+
 ## 2021-03-04
 
 Fixed an nasty bug when calculating the angle the bat should have to hit the ball
