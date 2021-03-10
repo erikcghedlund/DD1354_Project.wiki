@@ -1,5 +1,9 @@
 # Blog
 
+## 2021-03-10
+
+Fixed a bug where the acceleration for the bat and gravitational acceleration for ball didn't account for timestep interval. This has caused values that previously gave reasonable result to behave strangely or all together stop working. Testing for the correctness of the new code has therefore been difficult.
+
 ## 2021-03-08
 
 First demo gif:
