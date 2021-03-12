@@ -1,5 +1,9 @@
 # Blog
 
+## 2021-03-12
+
+I have finally settled on using a combination of a json-file and console interface for user input. Plenty of hours have been wasted on creating a user-interface at this point unfortunately
+
 ## 2021-03-10
 
 Fixed a bug where the acceleration for the bat and gravitational acceleration for ball didn't account for timestep interval. This has caused values that previously gave reasonable result to behave strangely or all together stop working. Testing for the correctness of the new code has therefore been difficult.
